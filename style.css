@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 100%;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+@keyframes gradientFlow {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+html{
+    scroll-behavior: smooth; /* Плавный скролл для всех якорей */
+}
+
+
+
+body{
+    background-color: #141619;
+}
+nav{
+    width: 100%;
+    height: 8.15vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: fixed;
+    background-color: #141619;
+}
+.nav{
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.navigation{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 20%;
+    height: 4.07vh;
+}
+.navigationMobile{
+    width: 60%;
+    height: 4.07vh;
+}
+.navigationGet{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.menu{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menuPart{
+    width: 20%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.menuTwo{
+    display: none;
+}
+.circleNav{
+    margin-right: 1vw;
+    width: 1.2vw;
+    height: 1.2vw;
+    border-radius: 100%;
+    background: linear-gradient(135deg, #665DCD 0%, #5FA4E6 45%, #D2AB67 100%);
+    animation: gradientFlow 3s ease infinite; /* Плавный цикл */
+    background-size: 400% 400%; /* Увеличиваем для анимации */
+}
+
+
+
+
+
+
+header{
+    width: 100%;
+    min-height: 60vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.header{
+    width: 38%;
+    height: 10vw;
+}
+.slot{
+    width: 100%;
+    text-align: center;
+    margin-top: 1.5vw;
+}
+.headerTitle{
+    font-size: 460.5%;
+    line-height: 8vw;
+}
+.buttom{
+    margin: auto auto;
+    width: 35%;
+    height: 4.5vw;
+    background: linear-gradient(135deg, #665DCD 0%, #5FA4E6 45%, #D2AB67 100%);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 0.6vh;
+    animation: gradientFlow 3s ease infinite; /* Плавный цикл */
+    background-size: 400% 400%; /* Увеличиваем для анимации */
+}
+.text{
+    color: #e5e5e5cb;
+    font-size: 1.5vw;
+    line-height: 2.5vw
+}
+
+
+
+
+.services{
+    padding-top: 20vw;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    font-size: 1.5vw;
+}
+.wrapperServices{
+    width: 75%;
+    height: 400vw;
+}
+
+
+
+
+.aboutUs{
+    width: 100%;
+    height: 50vw;
+}
+.wrapperAboutContent{
+    width: 100%;
+    min-height: 50%;
+}
+.wrepperBlock{
+  padding: 0vw 16vw 0vw 16vw ;
+}
+.wrapperAboutPart{
+    padding-top: 2vw;
+}
+.aboutTitle{
+    text-align: center;
+    font-size: 4.5vw;
+}
+.aboutText{
+    text-align: center;
+    color: #e5e5e5cb;
+}
+table{
+    background: linear-gradient(135deg, #665DCD 0%, #5FA4E6 45%, #D2AB67 100%);
+    animation: gradientFlow 3s ease infinite;
+    background-size: 400% 400%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+td{
+    width: 40vw;
+    height: 12vw;
+    text-align: center;
+    background-color: #141619;
+    transition: 2s ease-out;
+    
+}
+tr{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+td:hover{
+    background: linear-gradient(135deg, #665DCD 0%, #5FA4E6 45%, #D2AB67 100%);
+    animation: gradientFlow 2s ease infinite;
+    background-size: 400% 400%;
+}
+.textBlockTable{
+    padding: 1vw 2vw 0vw 2vw;
+}
+.textBlockTabl{
+    padding: 0;
+}
+.wrapperTableTitle{
+    font-size: 3vw;
+}
