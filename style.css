@@ -122,6 +122,9 @@ header{
     font-size: 1.5vw;
     line-height: 2.5vw
 }
+.textButtom{
+    font-size: 1.2vw;
+}
 
 
 
@@ -164,6 +167,7 @@ header{
 .aboutText{
     text-align: center;
     color: #e5e5e5cb;
+    font-size: 1.5vw;
 }
 table{
     background: linear-gradient(135deg, #665DCD 0%, #5FA4E6 45%, #D2AB67 100%);
@@ -172,6 +176,8 @@ table{
     align-items: center;
     justify-content: center;
     display: flex;
+    width: 100%;
+    height: 24;
 }
 td{
     width: 40vw;
@@ -193,10 +199,113 @@ td:hover{
 }
 .textBlockTable{
     padding: 1vw 2vw 0vw 2vw;
+    color: #e5e5e5cb;
+    font-size: 1.5vw;
 }
 .textBlockTabl{
     padding: 0;
 }
 .wrapperTableTitle{
     font-size: 3vw;
+}
+
+
+
+.criptoMarketMaking{
+    padding-top: 9vw;
+    width: 100%;
+    height: 80vw;
+}
+
+.marketBlock{
+    width: 100%;
+    height: 20vw;
+}
+.marketTitle{
+    font-size: 4.5vw;
+    text-align: center;
+}
+.marketText{
+    color: #e5e5e5cb;
+    font-size: 1.5vw;
+    text-align: center;
+    padding: 2vw 15vw 0vw 15vw;
+}
+.blockDisplay{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100%;
+}
+.marketBlockContent{
+    width: 50%;
+    height: 10vw;
+    padding-right: 7vw;
+}
+.marketCenterTitle{
+    font-size: 3vw;;
+}
+.marketCenterText{
+    color: #e5e5e5cb;
+    font-size: 1.5vw;
+}
+.marketBlockContent p{
+    padding-top: 2vw;
+}
+.lineLearn{
+    padding-top: 0.2vw;
+    width: 7vw;
+    max-height: 1%;
+    border: 3px solid linear-gradient(135deg, #665DCD 0%, #5FA4E6 45%, #D2AB67 100%);
+    background: linear-gradient(135deg, #665DCD 0%, #5FA4E6 45%, #D2AB67 100%);
+    animation: gradientFlow 2s ease infinite;
+    background-size: 400% 400%;
+}
+.imgBlock1{
+    position: absolute;
+    padding: 12vw 0vw 0vw 27vw;
+    z-index: 4;
+}
+.imgBlock2{
+    position: absolute;
+    padding: 5vw 0vw 0vw 21vw;
+    z-index: 3;
+}
+.imgBlock3{
+    position: absolute;
+    padding: 13.2vw 0vw 0vw 16vw;
+    z-index: 2;
+}
+.imgBlock4{
+    position: absolute;
+    padding: 5vw 0vw 0vw 16vw;
+    z-index: 1;
+}
+.marketBlockTwo{
+    padding-top: 10vw;
+    width: 100%;
+    height: 20vw;
+}
+.wrapperImgTwo{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.blockPcMobile{
+    width: 100%;
+    height: 100%;
+}
+.MobilePc{
+    position: absolute;
+    z-index: 3;
+}
+.BlockTocen{
+    position: absolute;
+    padding-top: 6.5vw;
+    z-index: 2;
+}
+.BlockTocens{
+    position: absolute;
+    padding-top: 10vw;
+    z-index: 1;
 }
